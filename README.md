@@ -1,93 +1,100 @@
-# hlargeen
+# Vue 3 + Vite
+
+This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+
+## Recommended IDE Setup
+## pnpm install vue-router    pnpm add -D sass  pnpm install unplugin-vue-components --save-dev      
+## pnpm add -D vite-plugin-compression  下载可视化pnpm install @kjgl77/datav-vue3 
+## 下载地图  pnpm install @amap/amap-jsapi-loader --save
+##  图表 https://g6.antv.antgroup.com/examples/scene-case/default/#battle-array   pnpm install @antv/g @antv/g6   pnpm install --save @antv/g6
+# // 安装L7 依赖   pnpm install --save @antv/l7    // 安装第三方底图依赖  pnpm install --save @antv/l7-maps
+
+- [VS Code](https://code.visualstudio.com/) + [Vue - Official](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (previously Volar) and disable Vetur
 
 
+<!-- {
+  type: 'lines',              // 使用 lines 类型创建流动效果
+  coordinateSystem: 'cartesian2d', // 在直角坐标系中显示
+  polyline: true,             // 启用多段线模式
+  zlevel: 1,                  // 设置图层级别
+  effect: {
+    show: true,               // 显示特效
+    period: 2,                // 动画周期(秒)
+    symbolSize: 5,            // 特效点大小
+    trailLength: 0.5,         // 拖尾长度(0-1之间)
+    color: '#fff'             // 特效点颜色
+  },
+  lineStyle: {
+    color: '#fff',            // 线条颜色
+    width: 0,                 // 线条宽度设为0
+    opacity: 0                // 完全透明(隐藏线条只显示特效点)
+  },
+  data: [...]                 // 流动路径数据
+} -->
 
-## Getting started
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+<!-- https://blog.csdn.net/qq_62035394/article/details/141353360 方块一行多少个 -->
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+<!-- https://blog.csdn.net/2501_92872533/article/details/155309035 修改表格样式 -->
 
-## Add your files
 
-* [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+    <!--  public ClassInfo classzhuid(ClassInfo obj) {
 
-```
-cd existing_repo
-git remote add origin http://192.168.174.129/root/hlargeen.git
-git branch -M main
-git push -uf origin main
-```
+     ClassInfo obj1 = new ClassInfo();
+      obj1.classInfo = new ArrayList<>();
+        List<ClassInfozi> result = testmapper.classzhuid(obj.getId());
+        for (ClassInfozi item : result) {
+            System.out.println("item" + item);
+           obj1.classInfo.add(item);
+        }
+ 
+     return obj1; -->
 
-## Integrate with your tools
+    }
+    <!-- 返回参数：{
+	"code": 0,
+	"msg": "",
+	"data": {
+		"id": null,
+		"classname": null,
+		"classInfo": [
+			{
+				"id": 95,
+				"deleid": null,
+				"classid": 46,
+				"price": 0.01,
+				"count": 1,
+				"status": 1,
+				"classname": "1",
+				"createTime": null,
+				"updateTime": null,
+				"list2": null
+			},
+			{
+				"id": 96,
+				"deleid": null,
+				"classid": 46,
+				"price": 0.01,
+				"count": 1,
+				"status": 1,
+				"classname": "2",
+				"createTime": null,
+				"updateTime": null,
+				"list2": null
+			}
+		],
+		"createTime": null,
+		"updateTime": null
+	}
+}
 
-* [Set up project integrations](http://192.168.174.129/root/hlargeen/-/settings/integrations)
+请求参数：
+{
+"id":46
+}  -->
 
-## Collaborate with your team
+# 响应格式错误：没有返回 return Result.success(result);导致前端界面出错
 
-* [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
 
-## Test and Deploy
+        
 
-Use the built-in continuous integration in GitLab.
-
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
-
-***
-
-# Editing this README
-
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
